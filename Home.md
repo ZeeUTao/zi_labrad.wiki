@@ -28,8 +28,8 @@ Directory of Java8 should be added in environment variable, as the key of `JAVA_
 Exception in thread "main" java.sql.SQLException: path to 'C:\Users\user_name\.labrad\users.sqlite': 'C:\Users\zeeut\.labrad' does not exist
 ```
 
-When your computer first run labrad, you may meet such error. There are two solutions
+When your computer firstly run labrad, you may meet such error. There are two solutions
 
 - run `scalabrad-0.8.3\bin\labrad.bat` directly with Administrator permissions, which will create a folder `C:\Users\user_name\.labrad`. 
-- Or you can create ``C:\Users\user_name\.labrad` manually. 
+- Or you can create `C:\Users\user_name\.labrad` manually. 
 

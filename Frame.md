@@ -68,7 +68,7 @@ Google，浙大，用DAC, ADC板卡系列的软件都是基于 Labrad 的框架�
 
 ## Qubit object
 
-general frame to a scalable measurement
+general frame to scalable experiment
 
 ### channel (dictionary)
 
@@ -94,7 +94,7 @@ q1.xy = gate_U0 + gate_U1 + gate_U2
 q2.z = gate_CZ
 ```
 
-It will be converted into array before sent to instrument object. 
+It will be converted into **array** before sent to instrument object. 
 
 ```python
 wave_AWG = func2array(wave_func)
@@ -105,6 +105,26 @@ send_waveform(wave_AWG)
 
 
 
+
+```mermaid
+stateDiagram-v2
+	[*] --> user
+	user --> qubits
+
+	state user {
+	python --> pulses : waveforms
+	python --> iteration_logic : muliplex/automate
+    Registry --> parameters
+    Registry --> channel
+    }
+    
+	state qubits {
+	[*] --> data_array : func2array
+	data_array --> device : driver/API
+    }
+
+    
+```
 
 
 
